@@ -1,3 +1,6 @@
+<h1 align="center">aminbiograph | Repository No. 05</h1>
+
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/aminbiography/tailwind-css-bootstrap-dom-algorithms/refs/heads/main/Tailwind-CSS-Bootstrap-%26-DOM-Algorithms.jpg" alt="Tailwind CSS, Bootstrap and DOM Algorithms" width="200">
 </p>  
@@ -6,7 +9,7 @@
 
 # Tailwind CSS, Bootstrap & DOM Algorithms
 
-A front-end development learning repository covering Tailwind CSS, Bootstrap, and the JavaScript Document Object Model (DOM), with practical examples, technical notes, and reference materials.
+A front-end development exploring repository covering Tailwind CSS, Bootstrap, and the JavaScript Document Object Model (DOM), with practical examples, technical notes, and reference materials.
 
 ## Introduction
 
@@ -40,7 +43,7 @@ Topics include:
 
 ### 2. Bootstrap
 
-Learn Bootstrap fundamentals and responsive front-end development concepts.
+Learn Bootstrap algorithm and responsive front-end development concepts.
 
 Topics include:
 
@@ -64,7 +67,7 @@ Explore the utility-first approach to styling modern web interfaces.
 
 Topics include:
 
-- Tailwind CSS fundamentals
+- Tailwind CSS algorithm 
 - Utility-first CSS methodology
 - Responsive design modifiers
 - Breakpoints and responsive layouts
@@ -99,11 +102,11 @@ tailwind-css-bootstrap-dom-algorithms/
 └── tailwind-css.css
 ```
 
-## Learning Approach
+## Exploring Approach
 
 The repository provides a combination of technical explanations, code examples, and framework-specific reference materials.
 
-It is intended to help learners:
+It is intended to help audiences:
 
 - Understand DOM structure and manipulation.
 - Practice JavaScript interaction with HTML elements.
@@ -687,7 +690,7 @@ console.log(advancedDOMOverview);
 
 ## Purpose
 
-This repository is maintained as a personal learning and reference resource for front-end development. It brings together DOM concepts, Bootstrap documentation, and Tailwind CSS learning materials in one place.
+This repository is maintained as a personal exploring and reference resource for front-end development. It brings together DOM concepts, Bootstrap documentation, and Tailwind CSS exploring materials in one place.
 
 ## Author
 
