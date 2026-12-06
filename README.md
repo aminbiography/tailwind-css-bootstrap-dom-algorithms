@@ -1,5 +1,8 @@
-<h1 align="center">aminbiograph | Repository No. 05</h1>  
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-05-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 05">
+</p>
 
+---
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/aminbiography/tailwind-css-bootstrap-dom-algorithms/refs/heads/main/Tailwind-CSS-Bootstrap-%26-DOM-Algorithms.jpg" alt="Tailwind CSS, Bootstrap and DOM Algorithms" width="200">
