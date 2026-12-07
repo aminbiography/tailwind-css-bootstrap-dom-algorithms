@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-05-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 05">
-  <img src="https://img.shields.io/badge/Development-Tailwind%20CSS%20%26%20Bootstrap-purple?style=for-the-badge" alt="Tailwind CSS & Bootstrap Development">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-05-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 05">
+  <img src="https://img.shields.io/badge/Development-Tailwind%20CSS%20%26%20Bootstrap-purple?style=for-the-badge&labelColor=green" alt="Tailwind CSS & Bootstrap Development">
 </p>
 
 ---
